@@ -2,7 +2,11 @@
 
 <div align="center">
 
-**[Story](#the-thread)&nbsp;·&nbsp;[Open work](#open-work)&nbsp;·&nbsp;[System](#the-system-behind-the-work)&nbsp;·&nbsp;[Ideas](#what-im-exploring)&nbsp;·&nbsp;[Writing](#writing--conversations)&nbsp;·&nbsp;[Connect](#find-me)&nbsp;·&nbsp;[Sponsor](https://github.com/sponsors/indranilbanerjee)**
+**[Story](#the-thread)&nbsp;·&nbsp;[Open work](#open-work)&nbsp;·&nbsp;[System](#the-system-behind-the-work)&nbsp;·&nbsp;[Ideas](#what-im-exploring)&nbsp;·&nbsp;[Writing](#writing--conversations)&nbsp;·&nbsp;[Connect](#find-me)**
+
+<br>
+
+[![Sponsor this work](https://img.shields.io/badge/Sponsor_this_work-❤-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=252525)](https://github.com/sponsors/indranilbanerjee)
 
 </div>
 
@@ -106,18 +110,13 @@ I write about AI systems, marketing engineering, digital operations, and the pra
 |---|---|---|
 | **[indranil.in](https://indranil.in)**<br><sub>Essays, notes, and the wider body of work.</sub> | **[LinkedIn](https://www.linkedin.com/in/askneelnow/)** · **[X](https://x.com/askneelnow)**<br><sub>Professional and shorter-form thinking as @askneelnow.</sub> | **[GitHub Discussions](https://github.com/indranilbanerjee/digital-marketing-pro/discussions)**<br><sub>Questions and ideas around the public systems.</sub> |
 
-## The boundaries
-
-My personal work lives here. **[NeelVerse Lab](https://github.com/NeelVerse-Lab)** is the separate business and product home. Employer and client work remains where it belongs: outside this public portfolio unless already released with permission.
-
-That separation is deliberate. A clean boundary makes public work more trustworthy.
-
 ## Find me
 
 <div align="center">
 
 [![Website](https://img.shields.io/badge/indranil.in-visit-FFE001?style=for-the-badge&labelColor=252525)](https://indranil.in)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-askneelnow-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/askneelnow/)
+[![YouTube](https://img.shields.io/badge/YouTube-AskNeelNow-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@askneelnow)
 [![X](https://img.shields.io/badge/X-@askneelnow-111111?style=for-the-badge&logo=x&logoColor=white)](https://x.com/askneelnow)
 [![Repositories](https://img.shields.io/badge/GitHub-all_public_work-F4F1E8?style=for-the-badge&logo=github&logoColor=white&labelColor=252525)](https://github.com/indranilbanerjee?tab=repositories)
 

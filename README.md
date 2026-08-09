@@ -1,97 +1,78 @@
 <div align="center">
 
-**[The Suite](#the-marketing-suite)&nbsp;·&nbsp;[DMClaw](#dmclaw)&nbsp;·&nbsp;[The Standard](#the-standard)&nbsp;·&nbsp;[Install](#install-once-run-anywhere)&nbsp;·&nbsp;[Connect](#connect)**
+**[About](#about)&nbsp;·&nbsp;[Selected work](#selected-work)&nbsp;·&nbsp;[Principles](#operating-principles)&nbsp;·&nbsp;[Directions](#what-im-exploring)&nbsp;·&nbsp;[Connect](#connect)**
 
 </div>
 
-<br>
+# Indranil “Neel” Banerjee
 
-I'm **Neel** — Indranil Banerjee. I build AI systems that do real work, and I hold them to one rule: **the output has to be trustworthy enough to ship without a human re-doing it.**
+**I build systems that help people and organizations do better work with AI—without giving up judgment, context, or accountability.**
 
-That rule is harder than it sounds, and it is where almost everything breaks. A demo can invent a statistic and nobody notices. A published article can't — not with a client's name on it, not under the EU AI Act, not when an editor checks your citations. A dashboard can estimate a number and look fine. A cost report can't — someone makes a budget decision on it.
+## About
 
-So the interesting work isn't the generation. It's everything around it: the verification, the gates, the measurement, the honest "I don't know" when the data isn't there. That's the thread through every project below.
+My first act was information security and ethical hacking. The second moved through growth marketing, enterprise digital operations, and AI transformation. The thread between them is simple: understand how a system really behaves, make the complex usable, and ship what holds up outside the demo.
 
-<br>
+Today I work across trustworthy AI execution, agentic systems, marketing engineering, persistent knowledge, and the infrastructure around human–AI collaboration. I am a practitioner first. The repositories below are selected evidence—things you can inspect, run, question, and improve—not a complete inventory of the work.
 
-## The Marketing Suite
+I also write and paint, and I think in Bengali as often as English. That human context matters to me: software is only useful when it meets a real person, a real organization, and a real consequence.
 
-Three plugins that run inside your AI coding agent. Each one is standalone, MIT-licensed, collects **no telemetry**, and ships with **zero auto-connecting integrations** — nothing phones anywhere unless you wire it yourself.
+## Selected work
 
-**[Digital Marketing Pro](https://github.com/indranilbanerjee/digital-marketing-pro)** <img src="https://img.shields.io/github/stars/indranilbanerjee/digital-marketing-pro?style=flat-square&label=%E2%98%85&labelColor=0D1117&color=2A3140" alt="stars" />
-<sub>A full marketing department in your terminal — strategy, SEO, AEO/GEO, paid media, email, CRM, analytics. Every answer is shaped by your brand profile, so nothing comes back generic. 158 skills, 24 specialist agents, and a 12-part engagement methodology that produces traceable deliverables instead of chat logs.</sub>
+**[Digital Marketing Pro](https://github.com/indranilbanerjee/digital-marketing-pro)** <img src="https://img.shields.io/github/stars/indranilbanerjee/digital-marketing-pro?style=flat-square&label=%E2%98%85&labelColor=0D1117&color=2A3140" alt="Digital Marketing Pro stars" /><br>
+<sub>An open-source marketing operating system that carries brand context through strategy, SEO, AEO/GEO, paid media, content, CRM, and analytics. It turns work into traceable artifacts instead of leaving it inside a chat window.</sub>
 
-**[ContentForge](https://github.com/indranilbanerjee/contentforge)** <img src="https://img.shields.io/github/stars/indranilbanerjee/contentforge?style=flat-square&label=%E2%98%85&labelColor=0D1117&color=2A3140" alt="stars" />
-<sub>Long-form content that survives an editor. A 10-phase pipeline researches, fact-checks every claim against a verified ledger, humanizes without the tells detectors look for, and returns a publication-ready Word file with working internal links and C2PA provenance. A quality gate runs after every phase, so bad output is caught before it propagates.</sub>
+**[DMClaw](https://github.com/indranilbanerjee/DMClaw)** <img src="https://img.shields.io/github/stars/indranilbanerjee/DMClaw?style=flat-square&label=%E2%98%85&labelColor=0D1117&color=2A3140" alt="DMClaw stars" /><br>
+<sub>An early-stage exploration of an agent-native marketing organization: capabilities instead of simulated departments, explicit autonomy controls, layered identity and brand context, memory, and accountable approval.</sub>
 
-**[SocialForge](https://github.com/indranilbanerjee/socialforge)** <img src="https://img.shields.io/github/stars/indranilbanerjee/socialforge?style=flat-square&label=%E2%98%85&labelColor=0D1117&color=2A3140" alt="stars" />
-<sub>A monthly content calendar in, finished on-brand creative out — AI images and video, copy adapted per platform, compliance checked, assembled into a client-ready delivery document with approval steps where a human should look.</sub>
+**[ContentForge](https://github.com/indranilbanerjee/contentforge)** <img src="https://img.shields.io/github/stars/indranilbanerjee/contentforge?style=flat-square&label=%E2%98%85&labelColor=0D1117&color=2A3140" alt="ContentForge stars" /><br>
+<sub>A long-form editorial production system built around research, claim verification, review gates, source-aware internal linking, publication-ready delivery, and provenance.</sub>
 
-**[neels-plugins](https://github.com/indranilbanerjee/neels-plugins)** <img src="https://img.shields.io/github/stars/indranilbanerjee/neels-plugins?style=flat-square&label=%E2%98%85&labelColor=0D1117&color=2A3140" alt="stars" />
-<sub>The marketplace that installs all three.</sub>
+**[SocialForge](https://github.com/indranilbanerjee/socialforge)** <img src="https://img.shields.io/github/stars/indranilbanerjee/socialforge?style=flat-square&label=%E2%98%85&labelColor=0D1117&color=2A3140" alt="SocialForge stars" /><br>
+<sub>A social production system that turns a content calendar into on-brand copy, images, video, and client-ready delivery, with compliance checks and human approval at the consequential steps.</sub>
 
-<br>
+The shared installation hub for the three marketing systems is **[neels-plugins](https://github.com/indranilbanerjee/neels-plugins)**.
 
-## DMClaw
+## Operating principles
 
-**[DMClaw](https://github.com/indranilbanerjee/DMClaw)** — a vertical AI operating system for digital marketing.
-
-The suite above gives you capabilities. DMClaw is the layer that runs an entire agency on them: an identity cascade so agency voice, brand voice, and campaign context stack correctly; an autonomy dial you set per client and per task type, from "draft and ask me" to "just do it"; and capabilities instead of departments. For a solo founder it replaces the org chart. For a large agency it's an acceleration layer on top of one.
-
-<br>
-
-## The Standard
-
-Everything here is built to the same bar, because I've watched each of these failures cost real money:
-
-| The failure | What runs instead |
+| Principle | What it means in practice |
 |---|---|
-| Invented statistics, dead citations | Claims verified against a research ledger; every URL fetched live before it ships |
-| Copy that reads like a machine wrote it | Humanizing built on how detectors actually work — grounding in real specifics, never inserted filler |
-| Estimated numbers presented as facts | Measured data, or an honest gap — estimation is the last resort, never the default |
-| Brand voice drifting between pieces | One brand profile that every skill reads, every time |
-| "Is this legal to publish?" | Per-market compliance rules and C2PA provenance for EU AI Act Article 50 |
-| Demos that fall over on real input | No stubs, no mock data, no fake auth — if it ships, it works end to end |
+| **Context before generation** | Brand, project, and organizational context are inputs—not clean-up work after a model responds. |
+| **Evidence before confidence** | Verify sources and live state. When the evidence is missing, say so plainly. |
+| **People at consequential decisions** | Automate throughput while preserving accountable approval where the outcome carries risk. |
+| **Systems over isolated prompts** | Build workflows, memory, gates, and durable artifacts that improve the next run. |
+| **Portability over lock-in** | Useful public systems should travel across models and agent environments where the underlying standards allow it. |
 
-<br>
+## What I’m exploring
 
-## Install once, run anywhere
+- Agent-native organizational infrastructure: how context, authority, capabilities, and accountability should fit together.
+- Persistent knowledge and personal AI: systems that remember not only what was said, but what proved useful.
+- Digital identity and delegation: making it clear who—or what—is acting, with whose authority, and who remains responsible.
+- Human capability amplified by software: tools that increase judgment and agency instead of replacing them with a polished average.
 
-Built on the [Agent Skills open standard](https://code.claude.com/docs/en/skills), so the same plugin runs natively across eight harnesses — Claude Code, Anthropic Cowork, OpenAI Codex, Cursor, GitHub Copilot CLI, Google Antigravity, Hermes Agent, OpenClaw — plus 35+ other Agent Skills clients.
-
-```bash
-/plugin marketplace add indranilbanerjee/neels-plugins
-/plugin install digital-marketing-pro@neels-plugins
-```
+These are research directions, not product announcements.
 
 <details>
-<summary><strong>Also on the shelf</strong></summary>
+<summary><strong>Earlier public work</strong></summary>
 
 <br>
 
-| Project | What it does |
-|---|---|
-| **[AEO Strategist](https://github.com/indranilbanerjee/aeo-strategist-claude-skill)** | Answer Engine Optimization skill for Claude — 16 modes, 12 industry verticals, 8 global markets |
-| **[AdminFinder](https://github.com/indranilbanerjee/AdminFinder)** | An early Perl tool for finding admin authentication pages. Old, but people still use it |
+- **[AEO Strategist](https://github.com/indranilbanerjee/aeo-strategist-claude-skill)** — an early open-source skill for turning user-supplied research into structured answer-engine strategy.
+- **[OpenFire AdminFinder](https://github.com/indranilbanerjee/AdminFinder)** — a 2013 Perl utility from my information-security years, preserved as part of the back catalogue.
 
 </details>
 
-<br>
-
 ## Connect
 
-I write about marketing engineering, AI agents, and what actually holds up in production.
+I write about AI systems, marketing engineering, and the practical work around human–AI collaboration.
 
 **[indranil.in](https://indranil.in)**&nbsp;·&nbsp;**[LinkedIn](https://www.linkedin.com/in/askneelnow/)**&nbsp;·&nbsp;**[X](https://x.com/askneelnow)**
-
-<br>
 
 ---
 
 <div align="center">
 
-<sub>If these save your team time, a ⭐ is the single thing that helps other teams find them.</sub>
+<sub>If the public work is useful, you can support its maintenance and documentation.</sub>
 
-<a href="https://github.com/sponsors/indranilbanerjee"><img src="https://img.shields.io/badge/sponsor-%E2%9D%A4-ea4aaa?logo=githubsponsors&logoColor=white&style=flat-square" alt="Sponsor" /></a>
+<a href="https://github.com/sponsors/indranilbanerjee"><img src="https://img.shields.io/badge/sponsor-%E2%9D%A4-ea4aaa?logo=githubsponsors&logoColor=white&style=flat-square" alt="Sponsor Indranil Banerjee" /></a>
 
 </div>

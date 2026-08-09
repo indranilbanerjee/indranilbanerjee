@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**[Story](#the-thread)&nbsp;·&nbsp;[Open work](#open-work)&nbsp;·&nbsp;[System](#the-system-behind-the-work)&nbsp;·&nbsp;[Ideas](#what-im-exploring)&nbsp;·&nbsp;[Writing](#writing--conversations)&nbsp;·&nbsp;[Connect](#find-me)**
+**[Story](#how-i-got-here)&nbsp;·&nbsp;[Open work](#open-work)&nbsp;·&nbsp;[System](#the-system-behind-the-work)&nbsp;·&nbsp;[Ideas](#questions-im-working-on)&nbsp;·&nbsp;[Writing](#writing--conversations)&nbsp;·&nbsp;[Connect](#find-me)**
 
 <br>
 
@@ -12,15 +12,15 @@
 
 <br>
 
-Everything I build asks the same question: **how can software expand human capability without erasing judgment, context, or accountability?**
+A question I keep returning to: **how can software expand human capability without erasing judgment, context, or accountability?**
 
-## The thread
+## How I got here
 
-My first act was information security and ethical hacking. The second moved through growth marketing, enterprise digital operations, and AI transformation. The surface changed; the instinct did not: understand how a system actually behaves, make the complex usable, and build something that survives contact with reality.
+I started in information security and ethical hacking. Later, my work moved into growth marketing, enterprise digital operations, and AI transformation. The job titles changed, but the habit stayed the same: understand how the system behaves, make the complexity usable, and build something people can actually rely on.
 
-Today that work spans trustworthy AI execution, agentic systems, marketing engineering, persistent knowledge, and digital identity. I am a practitioner first. The repositories here are selected evidence—things you can inspect, run, question, and improve—not the boundary of the work.
+Most of what I’m exploring now sits where AI systems, marketing engineering, memory, identity, and human judgment meet. I prefer to build before I explain. The repositories below are the parts you can inspect, run, question, and improve.
 
-I also write and paint, and I think in Bengali as often as English. That human context is not decoration. Software matters only when it meets a real person, a real organization, and a real consequence.
+Outside software, I write and paint. I think in Bengali as often as I do in English. For me, technology becomes useful when it meets a real person, a real organization, and a real consequence.
 
 <br>
 
@@ -36,7 +36,7 @@ I also write and paint, and I think in Bengali as often as English. That human c
 | **Evidence & evaluation** | What supports the answer, and how do we know it holds up? |
 | **Human approval** | Which consequential decisions must remain accountable to a person? |
 
-**Proof over hype** is the standard running through all five layers: claims should be inspectable, limits should be visible, and a polished demo should never be confused with a dependable system.
+The standard I care about is simple: **show the evidence, make the limits visible, and don’t confuse a polished demo with a dependable system.**
 
 ## Open work
 
@@ -87,28 +87,28 @@ I also write and paint, and I think in Bengali as often as English. That human c
 
 </details>
 
-## What I’m exploring
+## Questions I’m working on
 
 <table>
 <tr>
-<td valign="top" width="50%"><strong>Agent-native organizations</strong><br><sub>How context, authority, capabilities, memory, and accountability should fit together.</sub></td>
-<td valign="top" width="50%"><strong>Persistent knowledge & personal AI</strong><br><sub>Systems that remember not only what was said, but what proved useful.</sub></td>
+<td valign="top" width="50%"><strong>Agent-native organizations</strong><br><sub>How should context, authority, capabilities, memory, and accountability fit together?</sub></td>
+<td valign="top" width="50%"><strong>Persistent knowledge & personal AI</strong><br><sub>What should an AI remember—and how should that memory earn trust?</sub></td>
 </tr>
 <tr>
-<td valign="top" width="50%"><strong>Digital identity & delegation</strong><br><sub>Making it clear who is acting, with whose authority, and who remains responsible.</sub></td>
-<td valign="top" width="50%"><strong>Human capability</strong><br><sub>Tools that increase judgment and agency instead of replacing them with a polished average.</sub></td>
+<td valign="top" width="50%"><strong>Digital identity & delegation</strong><br><sub>How do we make it clear who is acting, with whose authority, and who remains responsible?</sub></td>
+<td valign="top" width="50%"><strong>Human capability</strong><br><sub>How can software extend judgment and agency without flattening either?</sub></td>
 </tr>
 </table>
 
-These are research directions, not product announcements.
+These are questions I’m actively exploring, not finished products.
 
 ## Writing & conversations
 
-I write about AI systems, marketing engineering, digital operations, and the practical work of human–AI collaboration.
+I write from the work: AI systems, marketing engineering, digital operations, and the practical edges of human–AI collaboration.
 
-| Read | Follow | Discuss |
+| Read | Watch & follow | Discuss |
 |---|---|---|
-| **[indranil.in](https://indranil.in)**<br><sub>Essays, notes, and the wider body of work.</sub> | **[LinkedIn](https://www.linkedin.com/in/askneelnow/)** · **[X](https://x.com/askneelnow)**<br><sub>Professional and shorter-form thinking as @askneelnow.</sub> | **[GitHub Discussions](https://github.com/indranilbanerjee/digital-marketing-pro/discussions)**<br><sub>Questions and ideas around the public systems.</sub> |
+| **[indranil.in](https://indranil.in)**<br><sub>Essays, notes, and the wider body of work.</sub> | **[YouTube](https://www.youtube.com/@askneelnow)** · **[LinkedIn](https://www.linkedin.com/in/askneelnow/)** · **[X](https://x.com/askneelnow)**<br><sub>Videos, shorter-form thinking, and ongoing conversations as @askneelnow.</sub> | **[GitHub Discussions](https://github.com/indranilbanerjee/digital-marketing-pro/discussions)**<br><sub>Questions and ideas around the public systems.</sub> |
 
 ## Find me
 
@@ -124,7 +124,7 @@ I write about AI systems, marketing engineering, digital operations, and the pra
 
 ### Help keep the public work useful
 
-Sponsorship supports maintenance, documentation, compatibility work, and carefully scoped experiments in the open. It does not buy a private support queue or a delivery promise.
+Sponsorship helps with maintenance, documentation, compatibility work, and small public experiments. It doesn’t buy private support or guaranteed delivery.
 
 [![Sponsor this work](https://img.shields.io/badge/Sponsor_this_work-❤-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=252525)](https://github.com/sponsors/indranilbanerjee)
 

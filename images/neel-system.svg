@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" viewBox="0 0 880 330" role="img" aria-labelledby="title description">
+  <title id="title">The system behind Neel's work</title>
+  <desc id="description">Context, identity, agents, evidence, and approval connect to amplify human judgment.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#222222"/>
+      <stop offset="1" stop-color="#151515"/>
+    </linearGradient>
+    <linearGradient id="rail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B5613A"/>
+      <stop offset="0.5" stop-color="#FFE001"/>
+      <stop offset="1" stop-color="#F5F2E8"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.03"/>
+    </pattern>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="879" height="329" rx="14" fill="url(#background)" stroke="#3A3A36"/>
+  <rect x="1" y="1" width="878" height="328" rx="13" fill="url(#grid)"/>
+
+  <text x="56" y="48" fill="#9D9D97" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="2">THE SYSTEM BEHIND THE WORK</text>
+  <text x="56" y="91" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="30" font-weight="720">Capability needs more than a capable model.</text>
+
+  <path d="M90 163H790" fill="none" stroke="url(#rail)" stroke-width="3" stroke-linecap="round" opacity="0.78"/>
+
+  <g text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <g transform="translate(115 163)">
+      <circle r="17" fill="#171717" stroke="#B5613A" stroke-width="2"/>
+      <circle r="5" fill="#B5613A"/>
+      <text y="51" fill="#FFFFFF" font-size="13" font-weight="700" letter-spacing="1">CONTEXT</text>
+      <text y="72" fill="#969690" font-size="10">what matters</text>
+    </g>
+    <g transform="translate(277 163)">
+      <circle r="17" fill="#171717" stroke="#D9B42E" stroke-width="2"/>
+      <circle r="5" fill="#D9B42E"/>
+      <text y="51" fill="#FFFFFF" font-size="13" font-weight="700" letter-spacing="1">IDENTITY</text>
+      <text y="72" fill="#969690" font-size="10">who may act</text>
+    </g>
+    <g transform="translate(440 163)">
+      <circle r="22" fill="#FFE001"/>
+      <circle r="9" fill="#222222"/>
+      <text y="55" fill="#FFE001" font-size="13" font-weight="800" letter-spacing="1">AGENTS</text>
+      <text y="76" fill="#BDBDB7" font-size="10">work in motion</text>
+    </g>
+    <g transform="translate(603 163)">
+      <circle r="17" fill="#171717" stroke="#E7DE9E" stroke-width="2"/>
+      <circle r="5" fill="#E7DE9E"/>
+      <text y="51" fill="#FFFFFF" font-size="13" font-weight="700" letter-spacing="1">EVIDENCE</text>
+      <text y="72" fill="#969690" font-size="10">what holds up</text>
+    </g>
+    <g transform="translate(765 163)">
+      <circle r="17" fill="#171717" stroke="#F5F2E8" stroke-width="2"/>
+      <circle r="5" fill="#F5F2E8"/>
+      <text y="51" fill="#FFFFFF" font-size="13" font-weight="700" letter-spacing="1">APPROVAL</text>
+      <text y="72" fill="#969690" font-size="10">who decides</text>
+    </g>
+  </g>
+
+  <text x="440" y="284" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="25" font-weight="750">HUMAN JUDGMENT, AMPLIFIED.</text>
+  <text x="440" y="308" text-anchor="middle" fill="#9D9D97" font-family="Georgia, Charter, serif" font-size="14">Software carries the throughput. People retain the consequence.</text>
+</svg>

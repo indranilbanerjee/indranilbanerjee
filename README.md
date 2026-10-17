@@ -69,9 +69,17 @@ The standard I care about is simple: **show the evidence, make the limits visibl
 <sub>A social production system that turns a content calendar into on-brand copy, images, video, and client-ready delivery—with compliance checks and human approval at consequential steps.</sub>
 </td>
 </tr>
+<tr>
+<td valign="top" colspan="2">
+<h3><a href="https://github.com/indranilbanerjee/cutforge">CutForge</a></h3>
+<a href="https://github.com/indranilbanerjee/cutforge/stargazers"><img src="https://img.shields.io/github/stars/indranilbanerjee/cutforge?style=flat-square&label=stars&labelColor=252525&color=FFE001" alt="CutForge stars" /></a>
+<br><br>
+<sub>A video creation and editing system, from raw footage to final cut. It turns photos, clips, and voice notes into story-led films, brand films, explainers, and ads: people and dates verified before they appear, every cut timed from the measured narration, designed sound, and AI used only where no camera was.</sub>
+</td>
+</tr>
 </table>
 
-**Choose your route:** [run the broader marketing system](https://github.com/indranilbanerjee/digital-marketing-pro) · [study the agent architecture](https://github.com/indranilbanerjee/DMClaw) · [build long-form content](https://github.com/indranilbanerjee/contentforge) · [build social content](https://github.com/indranilbanerjee/socialforge) · [install the suite](https://github.com/indranilbanerjee/neels-plugins)
+**Choose your route:** [run the broader marketing system](https://github.com/indranilbanerjee/digital-marketing-pro) · [study the agent architecture](https://github.com/indranilbanerjee/DMClaw) · [build long-form content](https://github.com/indranilbanerjee/contentforge) · [build social content](https://github.com/indranilbanerjee/socialforge) · [make a film from real footage](https://github.com/indranilbanerjee/cutforge) · [install the suite](https://github.com/indranilbanerjee/neels-plugins)
 
 <details>
 <summary><strong>Earlier and experimental public work</strong></summary>
